@@ -1,0 +1,2528 @@
+{
+ "_meta": {
+  "generator": "Claude у локальній сесії (текст сторінок)",
+  "prompt_version": 4,
+  "generated": "2026-12-25",
+  "text_sha256": "fcf5151cdd64b4d4bb48aae083ecbcafa6946b38640040fe65428e40b02370c1"
+ },
+ "pages": {
+  "1": {
+   "kind": "cover",
+   "title": "English. 4 клас. Обкладинка",
+   "points": []
+  },
+  "2": {
+   "kind": "index",
+   "title": "Неправильні дієслова (A–H)",
+   "points": []
+  },
+  "3": {
+   "kind": "index",
+   "title": "Неправильні дієслова (H–W)",
+   "points": []
+  },
+  "4": {
+   "kind": "intro",
+   "title": "Титульна сторінка",
+   "points": []
+  },
+  "5": {
+   "kind": "intro",
+   "title": "Вихідні дані",
+   "points": []
+  },
+  "6": {
+   "kind": "intro",
+   "title": "Hello, dear friends!",
+   "points": []
+  },
+  "7": {
+   "kind": "toc",
+   "title": "Contents. Units, structures, language",
+   "points": []
+  },
+  "8": {
+   "kind": "toc",
+   "title": "Contents. Reading, listening, speaking",
+   "points": []
+  },
+  "9": {
+   "kind": "exercises",
+   "title": "Starter. Lesson 1. Chant",
+   "points": [],
+   "terms": [
+    {
+     "term": "glue",
+     "def": "клей"
+    },
+    {
+     "term": "to cut",
+     "def": "різати"
+    },
+    {
+     "term": "to stick",
+     "def": "приклеювати"
+    }
+   ],
+   "formulas": [
+    "Open and shut. Cut, cut, cut."
+   ]
+  },
+  "10": {
+   "kind": "exercises",
+   "title": "Starter. Lesson 1. About me",
+   "points": [],
+   "terms": [
+    {
+     "term": "to draw",
+     "def": "малювати"
+    },
+    {
+     "term": "to copy",
+     "def": "переписувати"
+    }
+   ],
+   "formulas": [
+    "My name is Ann. I am from Ukraine. I am ten."
+   ]
+  },
+  "11": {
+   "kind": "exercises",
+   "title": "Starter. Lesson 2. His or her?",
+   "points": [
+    "His кажемо про хлопчика, her — про дівчинку."
+   ],
+   "terms": [
+    {
+     "term": "surname",
+     "def": "прізвище"
+    }
+   ],
+   "formulas": [
+    "His name is Ben. Her name is Tina."
+   ]
+  },
+  "12": {
+   "kind": "exercises",
+   "title": "Starter. Lesson 3. What’s in the backpack?",
+   "points": [
+    "Про хлопчика й дівчинку кажемо has got."
+   ],
+   "terms": [
+    {
+     "term": "backpack",
+     "def": "рюкзак"
+    }
+   ],
+   "formulas": [
+    "He’s got a book in his backpack."
+   ]
+  },
+  "13": {
+   "kind": "exercises",
+   "title": "Starter. Lesson 4. Nice to meet you",
+   "points": [],
+   "terms": [
+    {
+     "term": "friend",
+     "def": "друг"
+    },
+    {
+     "term": "to introduce",
+     "def": "представляти"
+    }
+   ],
+   "formulas": [
+    "This is my friend Julie. Nice to meet you!"
+   ]
+  },
+  "14": {
+   "kind": "exercises",
+   "title": "Starter. Lesson 5. Countries",
+   "points": [],
+   "terms": [
+    {
+     "term": "country",
+     "def": "країна"
+    },
+    {
+     "term": "Germany",
+     "def": "Німеччина"
+    },
+    {
+     "term": "France",
+     "def": "Франція"
+    }
+   ],
+   "formulas": [
+    "Where are you from? — I am from Ukraine."
+   ]
+  },
+  "15": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 1. Favourite things",
+   "points": [],
+   "terms": [
+    {
+     "term": "favourite",
+     "def": "улюблений"
+    },
+    {
+     "term": "toy",
+     "def": "іграшка"
+    }
+   ],
+   "formulas": [
+    "My favourite sport is football."
+   ]
+  },
+  "16": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 2. Favourite games",
+   "points": [
+    "Snakes and Ladders — англійська настільна гра."
+   ],
+   "terms": [
+    {
+     "term": "skipping",
+     "def": "стрибання через скакалку"
+    },
+    {
+     "term": "board game",
+     "def": "настільна гра"
+    }
+   ]
+  },
+  "17": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 2. My, your, his, her, our, their",
+   "points": [
+    "Ці слова показують, кому належить предмет."
+   ],
+   "terms": [
+    {
+     "term": "our",
+     "def": "наш"
+    },
+    {
+     "term": "their",
+     "def": "їхній"
+    }
+   ],
+   "formulas": [
+    "We’re in Year Four. Our teacher is a woman."
+   ]
+  },
+  "18": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 3. Present Simple",
+   "points": [
+    "Питання ставимо з do, заперечення — з don’t."
+   ],
+   "terms": [
+    {
+     "term": "always",
+     "def": "завжди"
+    },
+    {
+     "term": "usually",
+     "def": "зазвичай"
+    },
+    {
+     "term": "often",
+     "def": "часто"
+    }
+   ],
+   "formulas": [
+    "Do you play games? — No, I don’t."
+   ]
+  },
+  "19": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 3. He plays, she helps",
+   "points": [
+    "Після he, she, it додаємо -s.",
+    "У запереченні вживаємо doesn’t."
+   ],
+   "formulas": [
+    "Max plays volleyball. He doesn’t like mornings."
+   ]
+  },
+  "20": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 4. Likes and dislikes",
+   "points": [],
+   "terms": [
+    {
+     "term": "to wake up",
+     "def": "прокидатися"
+    },
+    {
+     "term": "early",
+     "def": "рано"
+    },
+    {
+     "term": "stamp",
+     "def": "марка"
+    }
+   ],
+   "formulas": [
+    "Do you wake up early? — Yes, I do."
+   ]
+  },
+  "21": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 5. Clubs",
+   "points": [],
+   "terms": [
+    {
+     "term": "club",
+     "def": "гурток, клуб"
+    },
+    {
+     "term": "membership card",
+     "def": "членська картка"
+    },
+    {
+     "term": "hobby",
+     "def": "захоплення"
+    }
+   ]
+  },
+  "22": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 6. Our school clubs",
+   "points": [],
+   "terms": [
+    {
+     "term": "to be fond of",
+     "def": "захоплюватися"
+    },
+    {
+     "term": "to join",
+     "def": "приєднуватися"
+    },
+    {
+     "term": "different",
+     "def": "різний"
+    }
+   ],
+   "formulas": [
+    "I am fond of music."
+   ]
+  },
+  "23": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 7. School Hobby Fair",
+   "points": [
+    "Діти показують на ярмарку свої колекції."
+   ],
+   "terms": [
+    {
+     "term": "fair",
+     "def": "виставка, ярмарок"
+    },
+    {
+     "term": "collection",
+     "def": "колекція"
+    }
+   ]
+  },
+  "24": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 7. Collecting",
+   "points": [],
+   "terms": [
+    {
+     "term": "to collect",
+     "def": "збирати, колекціонувати"
+    },
+    {
+     "term": "coin",
+     "def": "монета"
+    },
+    {
+     "term": "badge",
+     "def": "значок"
+    },
+    {
+     "term": "collector",
+     "def": "колекціонер"
+    }
+   ]
+  },
+  "25": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 8. Present Continuous",
+   "points": [
+    "Цей час показує дію, що відбувається зараз.",
+    "Будуємо його так: am / is / are + дієслово з -ing."
+   ],
+   "formulas": [
+    "I am playing. She is dancing. They are jumping."
+   ]
+  },
+  "26": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 9. Is he playing?",
+   "points": [
+    "У питанні am, is, are ставимо на початок.",
+    "Для заперечення додаємо not."
+   ],
+   "formulas": [
+    "Are they playing? — No, they are not."
+   ]
+  },
+  "27": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 10. What are you doing?",
+   "points": [],
+   "terms": [
+    {
+     "term": "to clean",
+     "def": "прибирати"
+    },
+    {
+     "term": "to watch TV",
+     "def": "дивитися телевізор"
+    }
+   ],
+   "formulas": [
+    "What is Bill doing? — He is cleaning his room."
+   ]
+  },
+  "28": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 11. Fancy rap",
+   "points": [],
+   "terms": [
+    {
+     "term": "witch",
+     "def": "відьма"
+    },
+    {
+     "term": "dwarf",
+     "def": "гном"
+    },
+    {
+     "term": "broom",
+     "def": "мітла"
+    },
+    {
+     "term": "ball",
+     "def": "бал"
+    }
+   ]
+  },
+  "29": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 11. Things I do",
+   "points": [
+    "З I вживаємо am, з he / she / it — is, з you / we / they — are."
+   ],
+   "terms": [
+    {
+     "term": "to climb",
+     "def": "лазити"
+    },
+    {
+     "term": "to act",
+     "def": "грати на сцені"
+    }
+   ]
+  },
+  "30": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 12. Magicland",
+   "points": [],
+   "terms": [
+    {
+     "term": "pirate",
+     "def": "пірат"
+    },
+    {
+     "term": "ghost",
+     "def": "привид"
+    },
+    {
+     "term": "roller coaster",
+     "def": "американські гірки"
+    },
+    {
+     "term": "desert island",
+     "def": "безлюдний острів"
+    }
+   ]
+  },
+  "31": {
+   "kind": "exercises",
+   "title": "Unit 1. Lesson 12. Reporter in Magicland",
+   "points": [],
+   "terms": [
+    {
+     "term": "treasure",
+     "def": "скарб"
+    },
+    {
+     "term": "reporter",
+     "def": "репортер"
+    }
+   ],
+   "formulas": [
+    "Tom is eating an ice cream."
+   ]
+  },
+  "32": {
+   "kind": "exercises",
+   "title": "Unit 1. Revision. Interview",
+   "points": [],
+   "terms": [
+    {
+     "term": "to be good at",
+     "def": "добре вміти"
+    },
+    {
+     "term": "to be interested in",
+     "def": "цікавитися"
+    }
+   ],
+   "formulas": [
+    "What are you good at?"
+   ]
+  },
+  "33": {
+   "kind": "exercises",
+   "title": "Unit 1. Revision. English sports",
+   "points": [
+    "Англійці люблять різні види спорту."
+   ],
+   "terms": [
+    {
+     "term": "nation",
+     "def": "народ, нація"
+    },
+    {
+     "term": "hockey",
+     "def": "хокей"
+    }
+   ]
+  },
+  "34": {
+   "kind": "exercises",
+   "title": "Unit 1. Portfolio. E-mail about hobbies",
+   "points": [
+    "Лист починають вітанням і закінчують підписом."
+   ],
+   "terms": [
+    {
+     "term": "classmate",
+     "def": "однокласник"
+    }
+   ]
+  },
+  "35": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 1. My home",
+   "points": [],
+   "terms": [
+    {
+     "term": "street",
+     "def": "вулиця"
+    },
+    {
+     "term": "front door",
+     "def": "вхідні двері"
+    }
+   ],
+   "formulas": [
+    "I live at 10 Green Street."
+   ]
+  },
+  "36": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 2. House and flat",
+   "points": [],
+   "terms": [
+    {
+     "term": "flat",
+     "def": "квартира"
+    },
+    {
+     "term": "yard",
+     "def": "подвір’я"
+    },
+    {
+     "term": "balcony",
+     "def": "балкон"
+    },
+    {
+     "term": "block of flats",
+     "def": "багатоквартирний будинок"
+    },
+    {
+     "term": "behind",
+     "def": "позаду"
+    }
+   ]
+  },
+  "37": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 3. There is, there are",
+   "points": [
+    "There is кажемо про один предмет, there are — про кілька."
+   ],
+   "formulas": [
+    "There is a sofa in my room. There are two chairs."
+   ],
+   "terms": [
+    {
+     "term": "living room",
+     "def": "вітальня"
+    }
+   ]
+  },
+  "38": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 4. Rooms",
+   "points": [],
+   "terms": [
+    {
+     "term": "downstairs",
+     "def": "унизу"
+    },
+    {
+     "term": "upstairs",
+     "def": "нагорі"
+    },
+    {
+     "term": "dining room",
+     "def": "їдальня"
+    },
+    {
+     "term": "hall",
+     "def": "передпокій"
+    }
+   ]
+  },
+  "39": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 4. Tell about your house",
+   "points": [
+    "У питанні міняємо місцями there та is / are."
+   ],
+   "formulas": [
+    "Are there four chairs? — Yes, there are."
+   ]
+  },
+  "40": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 5. Questions about home",
+   "points": [
+    "Some — у твердженні, any — у питанні й запереченні."
+   ],
+   "terms": [
+    {
+     "term": "garage",
+     "def": "гараж"
+    },
+    {
+     "term": "armchair",
+     "def": "крісло"
+    }
+   ]
+  },
+  "41": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 6. Children’s rooms",
+   "points": [],
+   "terms": [
+    {
+     "term": "tidy",
+     "def": "охайний"
+    },
+    {
+     "term": "to share",
+     "def": "ділити з кимось"
+    },
+    {
+     "term": "wardrobe",
+     "def": "шафа"
+    },
+    {
+     "term": "curtain",
+     "def": "штора"
+    }
+   ]
+  },
+  "42": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 6. True or false",
+   "points": [],
+   "terms": [
+    {
+     "term": "carpet",
+     "def": "килим"
+    },
+    {
+     "term": "shelf",
+     "def": "полиця"
+    },
+    {
+     "term": "true",
+     "def": "правильний"
+    },
+    {
+     "term": "false",
+     "def": "помилковий"
+    }
+   ]
+  },
+  "43": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 7. In the town",
+   "points": [],
+   "terms": [
+    {
+     "term": "restaurant",
+     "def": "ресторан"
+    },
+    {
+     "term": "bakery",
+     "def": "пекарня"
+    },
+    {
+     "term": "greengrocery",
+     "def": "овочева крамниця"
+    }
+   ],
+   "formulas": [
+    "We buy bread at the bakery."
+   ]
+  },
+  "44": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 8. Places to go",
+   "points": [],
+   "terms": [
+    {
+     "term": "theatre",
+     "def": "театр"
+    },
+    {
+     "term": "museum",
+     "def": "музей"
+    },
+    {
+     "term": "gallery",
+     "def": "галерея"
+    },
+    {
+     "term": "cousin",
+     "def": "двоюрідний брат або сестра"
+    }
+   ]
+  },
+  "45": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 9. Where is it?",
+   "points": [],
+   "terms": [
+    {
+     "term": "opposite",
+     "def": "навпроти"
+    },
+    {
+     "term": "next to",
+     "def": "поряд із"
+    },
+    {
+     "term": "between",
+     "def": "між"
+    }
+   ],
+   "formulas": [
+    "The shop is next to the gallery."
+   ]
+  },
+  "46": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 9. My home town",
+   "points": [],
+   "terms": [
+    {
+     "term": "hospital",
+     "def": "лікарня"
+    },
+    {
+     "term": "bank",
+     "def": "банк"
+    },
+    {
+     "term": "library",
+     "def": "бібліотека"
+    },
+    {
+     "term": "shop assistant",
+     "def": "продавець"
+    }
+   ]
+  },
+  "47": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 10. London",
+   "points": [
+    "Лондон стоїть на річці Темзі (the Thames).",
+    "Тауерський міст — старий і відомий.",
+    "Hyde Park — великий парк."
+   ],
+   "terms": [
+    {
+     "term": "bridge",
+     "def": "міст"
+    },
+    {
+     "term": "famous",
+     "def": "відомий"
+    }
+   ]
+  },
+  "48": {
+   "kind": "exercises",
+   "title": "Unit 2. Lesson 10. More about London",
+   "points": [
+    "Поїзди під вулицями Лондона їздять у метро."
+   ],
+   "terms": [
+    {
+     "term": "underground",
+     "def": "метро"
+    },
+    {
+     "term": "fast",
+     "def": "швидкий"
+    },
+    {
+     "term": "slow",
+     "def": "повільний"
+    }
+   ]
+  },
+  "49": {
+   "kind": "exercises",
+   "title": "Unit 2. Lessons 11–12. Lolly’s cat",
+   "points": [
+    "Діти шукають кота Оскара.",
+    "Вони клеять оголошення з його фото й телефоном."
+   ],
+   "terms": [
+    {
+     "term": "church",
+     "def": "церква"
+    },
+    {
+     "term": "ill",
+     "def": "хворий"
+    }
+   ]
+  },
+  "50": {
+   "kind": "exercises",
+   "title": "Unit 2. Lessons 11–12. Where is Oscar?",
+   "points": [],
+   "terms": [
+    {
+     "term": "to hide",
+     "def": "ховатися"
+    },
+    {
+     "term": "to find",
+     "def": "знаходити"
+    },
+    {
+     "term": "happy",
+     "def": "щасливий"
+    }
+   ]
+  },
+  "51": {
+   "kind": "exercises",
+   "title": "Unit 2. Revision. A doll’s house",
+   "points": [],
+   "terms": [
+    {
+     "term": "fridge",
+     "def": "холодильник"
+    },
+    {
+     "term": "bathroom",
+     "def": "ванна кімната"
+    }
+   ],
+   "formulas": [
+    "There is some food in the fridge."
+   ]
+  },
+  "52": {
+   "kind": "exercises",
+   "title": "Unit 2. Revision. Homes in Britain",
+   "points": [
+    "Люди живуть у великих містах, містечках, селах."
+   ],
+   "terms": [
+    {
+     "term": "city",
+     "def": "велике місто"
+    },
+    {
+     "term": "town",
+     "def": "містечко"
+    },
+    {
+     "term": "village",
+     "def": "село"
+    }
+   ]
+  },
+  "53": {
+   "kind": "exercises",
+   "title": "Unit 2. Revision. Shops in the street",
+   "points": [],
+   "terms": [
+    {
+     "term": "pet shop",
+     "def": "зоомагазин"
+    },
+    {
+     "term": "sweet shop",
+     "def": "крамниця солодощів"
+    },
+    {
+     "term": "toy shop",
+     "def": "крамниця іграшок"
+    }
+   ]
+  },
+  "54": {
+   "kind": "exercises",
+   "title": "Unit 2. Portfolio. My dream room",
+   "points": [],
+   "terms": [
+    {
+     "term": "dream",
+     "def": "мрія"
+    },
+    {
+     "term": "lots of",
+     "def": "багато"
+    }
+   ],
+   "formulas": [
+    "This is my dream room."
+   ]
+  },
+  "55": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 1. Favourite holidays",
+   "points": [],
+   "terms": [
+    {
+     "term": "holiday",
+     "def": "свято"
+    },
+    {
+     "term": "month",
+     "def": "місяць"
+    },
+    {
+     "term": "present",
+     "def": "подарунок"
+    },
+    {
+     "term": "carol",
+     "def": "колядка"
+    }
+   ],
+   "formulas": [
+    "Christmas is in December."
+   ]
+  },
+  "56": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 2. St Nicholas",
+   "points": [
+    "Діти чекають подарунків від святого Миколая."
+   ],
+   "terms": [
+    {
+     "term": "pillow",
+     "def": "подушка"
+    },
+    {
+     "term": "polite",
+     "def": "ввічливий"
+    },
+    {
+     "term": "gift",
+     "def": "подарунок"
+    }
+   ]
+  },
+  "57": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 3. Christmas in England",
+   "points": [
+    "Англійські діти вішають панчохи над каміном."
+   ],
+   "terms": [
+    {
+     "term": "stocking",
+     "def": "панчоха"
+    },
+    {
+     "term": "fireplace",
+     "def": "камін"
+    },
+    {
+     "term": "to hang",
+     "def": "вішати"
+    }
+   ]
+  },
+  "58": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 3. St Nicholas and Santa Claus",
+   "points": [
+    "Українські діти знаходять подарунки під подушкою.",
+    "Англійські діти — у панчохах."
+   ],
+   "terms": [
+    {
+     "term": "under",
+     "def": "під"
+    }
+   ]
+  },
+  "59": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 4. Jim’s party",
+   "points": [],
+   "terms": [
+    {
+     "term": "to invite",
+     "def": "запрошувати"
+    },
+    {
+     "term": "fancy-dress party",
+     "def": "костюмована вечірка"
+    },
+    {
+     "term": "tomorrow",
+     "def": "завтра"
+    }
+   ]
+  },
+  "60": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 5. Future Simple",
+   "points": [
+    "Про майбутнє говоримо зі словом will.",
+    "Will not скорочуємо до won’t."
+   ],
+   "formulas": [
+    "I will be nine. Will you come?"
+   ],
+   "terms": [
+    {
+     "term": "to decorate",
+     "def": "прикрашати"
+    }
+   ]
+  },
+  "61": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 6. Family birthdays",
+   "points": [],
+   "terms": [
+    {
+     "term": "special",
+     "def": "особливий"
+    },
+    {
+     "term": "granny",
+     "def": "бабуся"
+    }
+   ],
+   "formulas": [
+    "My father will be 35 in March."
+   ]
+  },
+  "62": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 7. Apple pie",
+   "points": [],
+   "terms": [
+    {
+     "term": "flour",
+     "def": "борошно"
+    },
+    {
+     "term": "apple pie",
+     "def": "яблучний пиріг"
+    },
+    {
+     "term": "to go shopping",
+     "def": "ходити по магазинах"
+    }
+   ],
+   "formulas": [
+    "There is some butter."
+   ]
+  },
+  "63": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 8. Packs and bottles",
+   "points": [
+    "Їжу, яку не лічать, рахують упаковками."
+   ],
+   "terms": [
+    {
+     "term": "bar",
+     "def": "плитка"
+    },
+    {
+     "term": "jar",
+     "def": "банка"
+    },
+    {
+     "term": "bottle",
+     "def": "пляшка"
+    },
+    {
+     "term": "carton",
+     "def": "картонна коробка"
+    }
+   ],
+   "formulas": [
+    "a jar of jam"
+   ]
+  },
+  "64": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 9. How many or how much?",
+   "points": [
+    "How many — про те, що можна полічити.",
+    "How much — про те, що не лічимо."
+   ],
+   "formulas": [
+    "How many eggs? How much milk?"
+   ],
+   "terms": [
+    {
+     "term": "half",
+     "def": "половина"
+    }
+   ]
+  },
+  "65": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 10. How much is it?",
+   "points": [],
+   "terms": [
+    {
+     "term": "money",
+     "def": "гроші"
+    },
+    {
+     "term": "pound",
+     "def": "фунт"
+    }
+   ],
+   "formulas": [
+    "How much is it? — It is £50."
+   ]
+  },
+  "66": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 11. Birthday parties",
+   "points": [],
+   "terms": [
+    {
+     "term": "person",
+     "def": "людина"
+    },
+    {
+     "term": "card",
+     "def": "листівка"
+    }
+   ],
+   "formulas": [
+    "Many happy returns of the day!"
+   ]
+  },
+  "67": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 12. Nick’s birthday",
+   "points": [
+    "У Канаді іменинникові мастять носа маслом на щастя."
+   ],
+   "terms": [
+    {
+     "term": "for good luck",
+     "def": "на щастя"
+    },
+    {
+     "term": "butter",
+     "def": "вершкове масло"
+    }
+   ]
+  },
+  "68": {
+   "kind": "exercises",
+   "title": "Unit 3. Lesson 12. Party list",
+   "points": [],
+   "terms": [
+    {
+     "term": "candle",
+     "def": "свічка"
+    },
+    {
+     "term": "biscuit",
+     "def": "печиво"
+    },
+    {
+     "term": "popcorn",
+     "def": "попкорн"
+    }
+   ]
+  },
+  "69": {
+   "kind": "exercises",
+   "title": "Unit 3. Revision. New Year’s resolutions",
+   "points": [
+    "На Новий рік британці та американці дають собі обіцянки."
+   ],
+   "terms": [
+    {
+     "term": "resolution",
+     "def": "рішення, обіцянка"
+    },
+    {
+     "term": "promise",
+     "def": "обіцянка"
+    }
+   ]
+  },
+  "70": {
+   "kind": "exercises",
+   "title": "Unit 3. Revision. What people do on holidays",
+   "points": [],
+   "terms": [
+    {
+     "term": "to celebrate",
+     "def": "святкувати"
+    },
+    {
+     "term": "decorations",
+     "def": "прикраси"
+    },
+    {
+     "term": "greeting card",
+     "def": "вітальна листівка"
+    }
+   ]
+  },
+  "71": {
+   "kind": "exercises",
+   "title": "Unit 3. Revision. In a food shop",
+   "points": [],
+   "terms": [
+    {
+     "term": "cheap",
+     "def": "дешевий"
+    },
+    {
+     "term": "shopping list",
+     "def": "список покупок"
+    },
+    {
+     "term": "today",
+     "def": "сьогодні"
+    }
+   ]
+  },
+  "72": {
+   "kind": "exercises",
+   "title": "Unit 3. Portfolio. Invitation",
+   "points": [
+    "У запрошенні пишуть, хто, коли й де святкує."
+   ],
+   "terms": [
+    {
+     "term": "invitation",
+     "def": "запрошення"
+    }
+   ]
+  },
+  "73": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 1. Healthy habits",
+   "points": [
+    "Не можна пропускати сніданок.",
+    "Перед їжею миють руки."
+   ],
+   "terms": [
+    {
+     "term": "healthy",
+     "def": "здоровий"
+    },
+    {
+     "term": "meal",
+     "def": "прийом їжі"
+    }
+   ],
+   "formulas": [
+    "Don’t skip breakfast!"
+   ]
+  },
+  "74": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 1. Good for your body",
+   "points": [],
+   "terms": [
+    {
+     "term": "dirty",
+     "def": "брудний"
+    },
+    {
+     "term": "to brush",
+     "def": "чистити щіткою"
+    },
+    {
+     "term": "tooth — teeth",
+     "def": "зуб — зуби"
+    }
+   ]
+  },
+  "75": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 2. Eating habits",
+   "points": [],
+   "terms": [
+    {
+     "term": "habit",
+     "def": "звичка"
+    }
+   ],
+   "formulas": [
+    "Milk is good for your teeth. Sweets are bad for your teeth."
+   ]
+  },
+  "76": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 3. A fitness club",
+   "points": [],
+   "terms": [
+    {
+     "term": "to finish",
+     "def": "закінчуватися"
+    },
+    {
+     "term": "clothes",
+     "def": "одяг"
+    },
+    {
+     "term": "exercise",
+     "def": "вправа"
+    }
+   ]
+  },
+  "77": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 3. You should",
+   "points": [
+    "Should вживаємо, щоб дати пораду."
+   ],
+   "formulas": [
+    "You should wash your hands."
+   ],
+   "terms": [
+    {
+     "term": "strong",
+     "def": "сильний"
+    },
+    {
+     "term": "wise",
+     "def": "мудрий"
+    }
+   ]
+  },
+  "78": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 4. Strong teeth",
+   "points": [],
+   "terms": [
+    {
+     "term": "dentist",
+     "def": "стоматолог"
+    },
+    {
+     "term": "how often",
+     "def": "як часто"
+    },
+    {
+     "term": "to choose",
+     "def": "вибирати"
+    }
+   ],
+   "formulas": [
+    "How often should you brush your teeth?"
+   ]
+  },
+  "79": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 5. What’s the matter?",
+   "points": [],
+   "terms": [
+    {
+     "term": "headache",
+     "def": "головний біль"
+    },
+    {
+     "term": "sore throat",
+     "def": "хворе горло"
+    },
+    {
+     "term": "cough",
+     "def": "кашель"
+    },
+    {
+     "term": "temperature",
+     "def": "температура"
+    }
+   ],
+   "formulas": [
+    "What’s the matter with you?"
+   ]
+  },
+  "80": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 5. Goldilocks is ill",
+   "points": [],
+   "terms": [
+    {
+     "term": "to be scared",
+     "def": "боятися"
+    },
+    {
+     "term": "to worry",
+     "def": "хвилюватися"
+    },
+    {
+     "term": "to call the doctor",
+     "def": "викликати лікаря"
+    }
+   ]
+  },
+  "81": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 6. Aches",
+   "points": [],
+   "terms": [
+    {
+     "term": "stomach ache",
+     "def": "біль у животі"
+    },
+    {
+     "term": "toothache",
+     "def": "зубний біль"
+    }
+   ],
+   "formulas": [
+    "Stay in bed!"
+   ]
+  },
+  "82": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 7. Doctor or dentist?",
+   "points": [],
+   "terms": [
+    {
+     "term": "medicine",
+     "def": "ліки"
+    },
+    {
+     "term": "patient",
+     "def": "пацієнт"
+    },
+    {
+     "term": "vet",
+     "def": "ветеринар"
+    },
+    {
+     "term": "twice a day",
+     "def": "двічі на день"
+    }
+   ]
+  },
+  "83": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 8. Colds",
+   "points": [],
+   "terms": [
+    {
+     "term": "runny nose",
+     "def": "нежить"
+    },
+    {
+     "term": "to sneeze",
+     "def": "чхати"
+    },
+    {
+     "term": "to have a cold",
+     "def": "бути застудженим"
+    }
+   ]
+  },
+  "84": {
+   "kind": "exercises",
+   "title": "Unit 4. Lesson 9. When you are ill",
+   "points": [],
+   "terms": [
+    {
+     "term": "flu",
+     "def": "грип"
+    },
+    {
+     "term": "to keep fit",
+     "def": "бути у формі"
+    },
+    {
+     "term": "to catch",
+     "def": "підхопити хворобу"
+    }
+   ]
+  },
+  "85": {
+   "kind": "exercises",
+   "title": "Unit 4. Lessons 10–11. Luka is in bed",
+   "points": [
+    "Лука каже, що захворів і не піде до школи.",
+    "Тато веде його до лікаря."
+   ],
+   "terms": [
+    {
+     "term": "to feel",
+     "def": "почуватися"
+    }
+   ]
+  },
+  "86": {
+   "kind": "exercises",
+   "title": "Unit 4. Lessons 10–11. The doctor’s answer",
+   "points": [
+    "Лікар здогадався: Лука боїться контрольної з математики."
+   ],
+   "terms": [
+    {
+     "term": "test",
+     "def": "контрольна"
+    },
+    {
+     "term": "illness",
+     "def": "хвороба"
+    }
+   ]
+  },
+  "87": {
+   "kind": "exercises",
+   "title": "Unit 4. Lessons 10–11. After reading",
+   "points": [],
+   "formulas": [
+    "Luka is in bed on Wednesday afternoon."
+   ],
+   "terms": [
+    {
+     "term": "homework",
+     "def": "домашнє завдання"
+    }
+   ]
+  },
+  "88": {
+   "kind": "exercises",
+   "title": "Unit 4. Revision. Should or shouldn’t",
+   "points": [
+    "Shouldn’t означає «не слід»."
+   ],
+   "formulas": [
+    "You shouldn’t eat many sweets."
+   ],
+   "terms": [
+    {
+     "term": "to touch",
+     "def": "торкатися"
+    }
+   ]
+  },
+  "89": {
+   "kind": "exercises",
+   "title": "Unit 4. Revision. Doctor’s advice",
+   "points": [],
+   "terms": [
+    {
+     "term": "advice",
+     "def": "порада"
+    },
+    {
+     "term": "first aid",
+     "def": "перша допомога"
+    },
+    {
+     "term": "to break a leg",
+     "def": "зламати ногу"
+    }
+   ]
+  },
+  "90": {
+   "kind": "exercises",
+   "title": "Unit 4. Portfolio. Health poster",
+   "points": [],
+   "terms": [
+    {
+     "term": "earache",
+     "def": "біль у вусі"
+    },
+    {
+     "term": "poster",
+     "def": "плакат"
+    },
+    {
+     "term": "idea",
+     "def": "думка, ідея"
+    }
+   ]
+  },
+  "91": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 1–2. Winter in Ukraine",
+   "points": [],
+   "terms": [
+    {
+     "term": "to ski",
+     "def": "кататися на лижах"
+    },
+    {
+     "term": "to skate",
+     "def": "кататися на ковзанах"
+    },
+    {
+     "term": "snowflake",
+     "def": "сніжинка"
+    },
+    {
+     "term": "sledge",
+     "def": "санки"
+    }
+   ],
+   "formulas": [
+    "I saw a beautiful picture."
+   ]
+  },
+  "92": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 1–2. Past Simple",
+   "points": [
+    "Про минуле говоримо в Past Simple.",
+    "До звичайних дієслів додаємо -ed.",
+    "Питання й заперечення — з did."
+   ],
+   "formulas": [
+    "They played yesterday. Did they play? They didn’t play."
+   ]
+  },
+  "93": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 3–4. Colder and warmer",
+   "points": [
+    "Щоб порівняти два предмети, додаємо -er і слово than."
+   ],
+   "formulas": [
+    "It is colder in Ukraine than in England."
+   ],
+   "terms": [
+    {
+     "term": "weather",
+     "def": "погода"
+    }
+   ]
+  },
+  "94": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 3–4. Compare",
+   "points": [],
+   "terms": [
+    {
+     "term": "snowy",
+     "def": "сніжний"
+    },
+    {
+     "term": "rainy",
+     "def": "дощовий"
+    },
+    {
+     "term": "short — shorter",
+     "def": "короткий — коротший"
+    }
+   ]
+  },
+  "95": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 5–6. The warmest season",
+   "points": [
+    "Найвищий ступінь має the та закінчення -est."
+   ],
+   "terms": [
+    {
+     "term": "dry",
+     "def": "сухий"
+    },
+    {
+     "term": "wet",
+     "def": "мокрий"
+    },
+    {
+     "term": "plant",
+     "def": "рослина"
+    }
+   ],
+   "formulas": [
+    "Summer is the warmest season."
+   ]
+  },
+  "96": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 5–6. Desert or dessert?",
+   "points": [],
+   "terms": [
+    {
+     "term": "desert",
+     "def": "пустеля"
+    },
+    {
+     "term": "dessert",
+     "def": "десерт"
+    },
+    {
+     "term": "ocean",
+     "def": "океан"
+    }
+   ],
+   "formulas": [
+    "Deserts are the driest places on Earth."
+   ]
+  },
+  "97": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 7–8. Our land",
+   "points": [],
+   "terms": [
+    {
+     "term": "land",
+     "def": "земля, край"
+    },
+    {
+     "term": "to destroy",
+     "def": "руйнувати"
+    },
+    {
+     "term": "top",
+     "def": "верх"
+    },
+    {
+     "term": "bottom",
+     "def": "низ"
+    }
+   ]
+  },
+  "98": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 7–8. The coldest places",
+   "points": [
+    "Найхолодніше на полюсах Землі.",
+    "В Арктиці живуть білі ведмеді, в Антарктиці — пінгвіни."
+   ],
+   "terms": [
+    {
+     "term": "seal",
+     "def": "тюлень"
+    },
+    {
+     "term": "polar bear",
+     "def": "білий ведмідь"
+    }
+   ]
+  },
+  "99": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 9. At the farmhouse",
+   "points": [],
+   "terms": [
+    {
+     "term": "farmhouse",
+     "def": "фермерський будинок"
+    },
+    {
+     "term": "roof",
+     "def": "дах"
+    }
+   ],
+   "formulas": [
+    "goose — geese; mouse — mice; sheep — sheep"
+   ]
+  },
+  "100": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 9. Opposites",
+   "points": [],
+   "terms": [
+    {
+     "term": "ugly",
+     "def": "потворний"
+    },
+    {
+     "term": "angry",
+     "def": "сердитий"
+    },
+    {
+     "term": "boring",
+     "def": "нудний"
+    }
+   ],
+   "formulas": [
+    "The house was old. It is new now."
+   ]
+  },
+  "101": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 10–11. Easy and difficult",
+   "points": [],
+   "terms": [
+    {
+     "term": "comfortable",
+     "def": "зручний"
+    },
+    {
+     "term": "easy",
+     "def": "легкий"
+    },
+    {
+     "term": "difficult",
+     "def": "важкий"
+    },
+    {
+     "term": "field",
+     "def": "поле"
+    },
+    {
+     "term": "thin",
+     "def": "худий"
+    }
+   ]
+  },
+  "102": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 10–11. More beautiful",
+   "points": [
+    "Перед довгими прикметниками ставимо more.",
+    "Good — better, bad — worse."
+   ],
+   "formulas": [
+    "The garden is more beautiful now."
+   ]
+  },
+  "103": {
+   "kind": "exercises",
+   "title": "Unit 5. Lessons 10–11. The Happy Farm",
+   "points": [],
+   "terms": [
+    {
+     "term": "dangerous",
+     "def": "небезпечний"
+    },
+    {
+     "term": "useful",
+     "def": "корисний"
+    },
+    {
+     "term": "life",
+     "def": "життя"
+    }
+   ]
+  },
+  "104": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 12. The most interesting",
+   "points": [
+    "Довгі прикметники в найвищому ступені мають the most.",
+    "Good — the best, bad — the worst."
+   ],
+   "terms": [
+    {
+     "term": "strange",
+     "def": "дивний"
+    },
+    {
+     "term": "lizard",
+     "def": "ящірка"
+    }
+   ],
+   "formulas": [
+    "the most interesting animal"
+   ]
+  },
+  "105": {
+   "kind": "exercises",
+   "title": "Unit 5. Lesson 12. Unusual animals",
+   "points": [
+    "Сова полює вночі."
+   ],
+   "terms": [
+    {
+     "term": "owl",
+     "def": "сова"
+    },
+    {
+     "term": "to hunt",
+     "def": "полювати"
+    },
+    {
+     "term": "neck",
+     "def": "шия"
+    }
+   ]
+  },
+  "106": {
+   "kind": "exercises",
+   "title": "Unit 5. Revision. Weather and seasons",
+   "points": [],
+   "terms": [
+    {
+     "term": "season",
+     "def": "пора року"
+    },
+    {
+     "term": "question",
+     "def": "запитання"
+    }
+   ],
+   "formulas": [
+    "What is the weather like today?"
+   ]
+  },
+  "107": {
+   "kind": "exercises",
+   "title": "Unit 5. Revision. Compare animals",
+   "points": [],
+   "terms": [
+    {
+     "term": "domestic animal",
+     "def": "свійська тварина"
+    },
+    {
+     "term": "intelligent",
+     "def": "розумний"
+    },
+    {
+     "term": "fast — faster",
+     "def": "швидкий — швидший"
+    }
+   ]
+  },
+  "108": {
+   "kind": "exercises",
+   "title": "Unit 5. Portfolio. My favourite animal",
+   "points": [],
+   "terms": [
+    {
+     "term": "friendly",
+     "def": "дружелюбний"
+    },
+    {
+     "term": "to describe",
+     "def": "описувати"
+    }
+   ],
+   "formulas": [
+    "It is big and friendly."
+   ]
+  },
+  "109": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 1–2. Travelling",
+   "points": [],
+   "terms": [
+    {
+     "term": "to travel",
+     "def": "подорожувати"
+    },
+    {
+     "term": "to stay",
+     "def": "зупинятися, гостювати"
+    },
+    {
+     "term": "by train",
+     "def": "поїздом"
+    }
+   ],
+   "formulas": [
+    "Jim likes travelling by plane."
+   ]
+  },
+  "110": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 1–2. Kinds of travelling",
+   "points": [],
+   "terms": [
+    {
+     "term": "pleasant",
+     "def": "приємний"
+    },
+    {
+     "term": "exciting",
+     "def": "захопливий"
+    }
+   ],
+   "formulas": [
+    "Travelling by train is more comfortable than by bus."
+   ]
+  },
+  "111": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 3. Last summer",
+   "points": [],
+   "terms": [
+    {
+     "term": "seaside",
+     "def": "узбережжя"
+    },
+    {
+     "term": "mountain",
+     "def": "гора"
+    },
+    {
+     "term": "river",
+     "def": "річка"
+    }
+   ],
+   "formulas": [
+    "My friends travelled to the seaside by car."
+   ]
+  },
+  "112": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 4–5. At the station",
+   "points": [],
+   "terms": [
+    {
+     "term": "to arrive",
+     "def": "прибувати"
+    },
+    {
+     "term": "to leave",
+     "def": "вирушати"
+    },
+    {
+     "term": "station",
+     "def": "станція, вокзал"
+    }
+   ],
+   "formulas": [
+    "The train leaves at five."
+   ]
+  },
+  "113": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 4–5. Me, him, her",
+   "points": [
+    "Ці займенники стоять після дієслова."
+   ],
+   "formulas": [
+    "I — me; he — him; she — her; we — us; they — them",
+    "I can see him."
+   ]
+  },
+  "114": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 6–7. Ready to travel",
+   "points": [],
+   "terms": [
+    {
+     "term": "ticket",
+     "def": "квиток"
+    },
+    {
+     "term": "passenger",
+     "def": "пасажир"
+    },
+    {
+     "term": "suitcase",
+     "def": "валіза"
+    },
+    {
+     "term": "to pack",
+     "def": "пакувати"
+    }
+   ]
+  },
+  "115": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 6–7. By car or on foot",
+   "points": [],
+   "terms": [
+    {
+     "term": "on foot",
+     "def": "пішки"
+    },
+    {
+     "term": "on business",
+     "def": "у справах"
+    },
+    {
+     "term": "for pleasure",
+     "def": "задля задоволення"
+    }
+   ],
+   "formulas": [
+    "Mary likes travelling on foot."
+   ]
+  },
+  "116": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 8–9. Timetable",
+   "points": [],
+   "terms": [
+    {
+     "term": "platform",
+     "def": "платформа"
+    },
+    {
+     "term": "bus station",
+     "def": "автовокзал"
+    },
+    {
+     "term": "information desk",
+     "def": "довідкове бюро"
+    }
+   ]
+  },
+  "117": {
+   "kind": "exercises",
+   "title": "Unit 6. Lessons 8–9. Buying a ticket",
+   "points": [],
+   "terms": [
+    {
+     "term": "ticket office",
+     "def": "квиткова каса"
+    },
+    {
+     "term": "waiting hall",
+     "def": "зала очікування"
+    }
+   ],
+   "formulas": [
+    "I would like a ticket to Lviv."
+   ]
+  },
+  "118": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 10. City transport",
+   "points": [
+    "Take a bus і catch a bus означають «поїхати автобусом»."
+   ],
+   "terms": [
+    {
+     "term": "tram",
+     "def": "трамвай"
+    },
+    {
+     "term": "trolleybus",
+     "def": "тролейбус"
+    }
+   ]
+  },
+  "119": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 11. A guest from Ukraine",
+   "points": [
+    "London Eye — велике оглядове колесо."
+   ],
+   "terms": [
+    {
+     "term": "guest",
+     "def": "гість"
+    },
+    {
+     "term": "to guess",
+     "def": "здогадуватися"
+    }
+   ]
+  },
+  "120": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 11. Round London",
+   "points": [],
+   "terms": [
+    {
+     "term": "open-top bus",
+     "def": "автобус із відкритим верхом"
+    },
+    {
+     "term": "map",
+     "def": "карта"
+    }
+   ],
+   "formulas": [
+    "We can go to the Houses of Parliament."
+   ]
+  },
+  "121": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 12. Grandparents are coming",
+   "points": [],
+   "terms": [
+    {
+     "term": "to miss",
+     "def": "сумувати за кимось"
+    },
+    {
+     "term": "to meet",
+     "def": "зустрічати"
+    }
+   ],
+   "formulas": [
+    "They are coming by train."
+   ]
+  },
+  "122": {
+   "kind": "exercises",
+   "title": "Unit 6. Lesson 12. After the story",
+   "points": [],
+   "terms": [
+    {
+     "term": "ship",
+     "def": "корабель"
+    },
+    {
+     "term": "hike",
+     "def": "похід"
+    },
+    {
+     "term": "place",
+     "def": "місце"
+    }
+   ]
+  },
+  "123": {
+   "kind": "exercises",
+   "title": "Unit 6. Revision. Did you travel?",
+   "points": [],
+   "formulas": [
+    "Did you travel by train? — Yes, I did."
+   ],
+   "terms": [
+    {
+     "term": "plane",
+     "def": "літак"
+    },
+    {
+     "term": "boat",
+     "def": "човен"
+    }
+   ]
+  },
+  "124": {
+   "kind": "exercises",
+   "title": "Unit 6. Revision. Ukrainian cities",
+   "points": [
+    "Київ — столиця України.",
+    "Львів відомий кавою та історією.",
+    "Одеса стоїть біля моря."
+   ],
+   "terms": [
+    {
+     "term": "capital",
+     "def": "столиця"
+    },
+    {
+     "term": "beach",
+     "def": "пляж"
+    }
+   ]
+  },
+  "125": {
+   "kind": "exercises",
+   "title": "Unit 6. Revision. Heathrow Airport",
+   "points": [
+    "Це дуже завантажений лондонський аеропорт.",
+    "Літаки літають звідти у 80 країн."
+   ],
+   "terms": [
+    {
+     "term": "airport",
+     "def": "аеропорт"
+    },
+    {
+     "term": "busy",
+     "def": "зайнятий, завантажений"
+    }
+   ]
+  },
+  "126": {
+   "kind": "exercises",
+   "title": "Unit 6. Portfolio. My bike",
+   "points": [],
+   "terms": [
+    {
+     "term": "bike",
+     "def": "велосипед"
+    },
+    {
+     "term": "plan",
+     "def": "план"
+    }
+   ],
+   "formulas": [
+    "I like my bike best of all."
+   ]
+  },
+  "127": {
+   "kind": "exercises",
+   "title": "Self-Check 1. Grammar and vocabulary",
+   "points": [
+    "Присвійні слова: my, your, his, her, our, their."
+   ],
+   "formulas": [
+    "Anna likes bananas. They are her favourite fruit."
+   ]
+  },
+  "128": {
+   "kind": "exercises",
+   "title": "Self-Check 1. Communication",
+   "points": [],
+   "terms": [
+    {
+     "term": "penfriend",
+     "def": "друг за листуванням"
+    },
+    {
+     "term": "to greet",
+     "def": "вітати"
+    }
+   ]
+  },
+  "129": {
+   "kind": "exercises",
+   "title": "Self-Check 2. Grammar and vocabulary",
+   "points": [],
+   "terms": [
+    {
+     "term": "double-decker",
+     "def": "двоповерховий автобус"
+    }
+   ],
+   "formulas": [
+    "There are two bookcases in my room."
+   ]
+  },
+  "130": {
+   "kind": "exercises",
+   "title": "Self-Check 2. Communication",
+   "points": [],
+   "terms": [
+    {
+     "term": "address",
+     "def": "адреса"
+    },
+    {
+     "term": "to compare",
+     "def": "порівнювати"
+    }
+   ]
+  },
+  "131": {
+   "kind": "exercises",
+   "title": "Self-Check 3. Grammar and vocabulary",
+   "points": [
+    "How much sugar, але how many cherries."
+   ],
+   "terms": [
+    {
+     "term": "sugar",
+     "def": "цукор"
+    },
+    {
+     "term": "cherry",
+     "def": "вишня"
+    }
+   ]
+  },
+  "132": {
+   "kind": "exercises",
+   "title": "Self-Check 3. Communication",
+   "points": [],
+   "terms": [
+    {
+     "term": "tradition",
+     "def": "традиція"
+    },
+    {
+     "term": "to create",
+     "def": "створювати"
+    }
+   ]
+  },
+  "133": {
+   "kind": "exercises",
+   "title": "Self-Check 4. Grammar and vocabulary",
+   "points": [],
+   "formulas": [
+    "You should drink a lot of water."
+   ],
+   "terms": [
+    {
+     "term": "outside",
+     "def": "надворі"
+    }
+   ]
+  },
+  "134": {
+   "kind": "exercises",
+   "title": "Self-Check 4. Communication",
+   "points": [],
+   "terms": [
+    {
+     "term": "to follow",
+     "def": "дотримуватися"
+    },
+    {
+     "term": "to act out",
+     "def": "розігрувати"
+    }
+   ]
+  },
+  "135": {
+   "kind": "exercises",
+   "title": "Self-Check 5. Grammar and vocabulary",
+   "points": [
+    "Неправильні дієслова запам’ятовують: write — wrote, go — went."
+   ],
+   "terms": [
+    {
+     "term": "insect",
+     "def": "комаха"
+    },
+    {
+     "term": "camel",
+     "def": "верблюд"
+    }
+   ]
+  },
+  "136": {
+   "kind": "exercises",
+   "title": "Self-Check 5. Communication",
+   "points": [],
+   "formulas": [
+    "This book is more interesting than that one."
+   ],
+   "terms": [
+    {
+     "term": "planet",
+     "def": "планета"
+    }
+   ]
+  },
+  "137": {
+   "kind": "exercises",
+   "title": "Self-Check 6. Grammar and vocabulary",
+   "points": [],
+   "formulas": [
+    "Jill walked in the park with them."
+   ],
+   "terms": [
+    {
+     "term": "camera",
+     "def": "фотоапарат"
+    }
+   ]
+  },
+  "138": {
+   "kind": "exercises",
+   "title": "Self-Check 6. Communication",
+   "points": [],
+   "terms": [
+    {
+     "term": "trip",
+     "def": "поїздка"
+    },
+    {
+     "term": "to visit",
+     "def": "відвідувати"
+    }
+   ]
+  },
+  "139": {
+   "kind": "index",
+   "title": "Vocabulary. Starter, Unit 1",
+   "points": []
+  },
+  "140": {
+   "kind": "index",
+   "title": "Vocabulary. Unit 1",
+   "points": []
+  },
+  "141": {
+   "kind": "index",
+   "title": "Vocabulary. Units 1–2",
+   "points": []
+  },
+  "142": {
+   "kind": "index",
+   "title": "Vocabulary. Units 2–3",
+   "points": []
+  },
+  "143": {
+   "kind": "index",
+   "title": "Vocabulary. Unit 3",
+   "points": []
+  },
+  "144": {
+   "kind": "index",
+   "title": "Vocabulary. Unit 4",
+   "points": []
+  },
+  "145": {
+   "kind": "index",
+   "title": "Vocabulary. Units 4–5",
+   "points": []
+  },
+  "146": {
+   "kind": "index",
+   "title": "Vocabulary. Unit 6",
+   "points": []
+  },
+  "147": {
+   "kind": "index",
+   "title": "Вихідні дані",
+   "points": []
+  },
+  "148": {
+   "kind": "index",
+   "title": "Audio scripts. Units 1–2",
+   "points": []
+  },
+  "149": {
+   "kind": "index",
+   "title": "Audio scripts. Units 2–4",
+   "points": []
+  }
+ }
+}
